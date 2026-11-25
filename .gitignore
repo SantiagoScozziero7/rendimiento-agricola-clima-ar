@@ -3,13 +3,6 @@
 venv/
 env/
 
-# Datos y modelos (no se versionan en Git; ver README para cómo obtenerlos)
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-models/*.pkl
-models/*.joblib
-!models/.gitkeep
-
 # Python
 __pycache__/
 *.py[cod]
