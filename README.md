@@ -6,6 +6,8 @@
 
 **[➡️ Ver el dashboard en vivo](https://rendimiento-agricola-clima-ar-vqh6jlawuaxa85257kxvqp.streamlit.app/)**
 
+![Dashboard - vista general](src/screenshot/agroclima-imagen1.png)
+
 Proyecto de Machine Learning end-to-end que combina 44 años de datos de producción agrícola y clima
 en Argentina para **predecir el rendimiento de los cultivos** (kg/ha), **descubrir zonas agroclimáticas**
 de forma no supervisada, y **explicar** qué factores mueven ese rendimiento.

@@ -26,3 +26,5 @@ nbstripout>=0.7
 
 # Tests
 pytest>=8.0
+
+openpyxl>=3.1
